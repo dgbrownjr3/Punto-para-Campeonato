@@ -152,9 +152,11 @@
       padding: 14px 24px;
       border-radius: 10px;
       font-size: 0.98rem;
+      transition: transform 0.15s ease, background 0.15s ease;
     }
     .btn-secondary:hover {
       background: var(--surface-hover);
+      transform: translateY(-1px);
     }
 
     /* Features Grid */
@@ -318,11 +320,16 @@
     <div class="partner-box">
       <h2 data-i18n="partner_title">¿Representas una marca, club o federación?</h2>
       <p data-i18n="partner_desc">
-        Integra tu catálogo en nuestro Brand Hub, actualiza los datos oficiales de tu club en el directorio o solicita nuestro Media Kit para patrocinios en torneos.
+        Integra tu catálogo en nuestro Brand Hub, actualiza los datos oficiales de tu club en el directorio o consulta nuestro Media Kit para patrocinios en torneos.
       </p>
-      <a href="mailto:info@ppctt.app?subject=Alianza%20/%20Media%20Kit%20PPCTT" class="btn-primary" data-i18n="partner_cta">
-        Contactar a info@ppctt.app
-      </a>
+      <div class="store-buttons">
+        <a href="mailto:info@ppctt.app?subject=Alianza%20/%20Media%20Kit%20PPCTT" class="btn-primary" data-i18n="partner_cta">
+          Contactar a info@ppctt.app
+        </a>
+        <a href="/mediakit" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="partner_mediakit">
+          Ver Media Kit
+        </a>
+      </div>
     </div>
   </section>
 
@@ -333,7 +340,7 @@
       <a href="/privacy" data-i18n="f_privacy">Política de Privacidad y Eliminación de Cuenta</a>
       <a href="/terms" data-i18n="f_terms">Términos y Condiciones</a>
       <a href="/support" data-i18n="f_support">Centro de Soporte</a>
-      <a href="https://admin.ppctt.app/admin" data-i18n="f_support">Admin</a>
+      <a href="https://admin.ppctt.app/admin">Admin</a>
       <a href="mailto:info@ppctt.app">info@ppctt.app</a>
     </div>
     <p>© 2026 Punto Para Campeonato (ppctt.app) — Panamá & América</p>
@@ -360,8 +367,9 @@
         f4_title: "Brand Hub & Equipamiento",
         f4_desc: "Descubre catálogos oficiales de marcas líderes de maderas, gomas y mesas con contacto directo para jugadores y clubes.",
         partner_title: "¿Representas una marca, club o federación?",
-        partner_desc: "Integra tu catálogo en nuestro Brand Hub, actualiza los datos oficiales de tu club en el directorio o solicita nuestro Media Kit para patrocinios en torneos.",
+        partner_desc: "Integra tu catálogo en nuestro Brand Hub, actualiza los datos oficiales de tu club en el directorio o consulta nuestro Media Kit para patrocinios en torneos.",
         partner_cta: "Contactar a info@ppctt.app",
+        partner_mediakit: "Ver Media Kit",
         f_home: "Inicio",
         f_privacy: "Política de Privacidad y Eliminación de Cuenta",
         f_terms: "Términos y Condiciones",
@@ -386,8 +394,9 @@
         f4_title: "Brand Hub & Equipment",
         f4_desc: "Browse official catalogs from top blade, rubber, and table brands with direct contact for players and clubs.",
         partner_title: "Represent a brand, club, or federation?",
-        partner_desc: "Showcase your catalog in our Brand Hub, update your club's official directory listing, or request our Media Kit for tournament sponsorships.",
+        partner_desc: "Showcase your catalog in our Brand Hub, update your club's official directory listing, or explore our Media Kit for tournament sponsorships.",
         partner_cta: "Contact info@ppctt.app",
+        partner_mediakit: "View Media Kit",
         f_home: "Home",
         f_privacy: "Privacy Policy & Account Deletion",
         f_terms: "Terms & Conditions",
@@ -412,8 +421,9 @@
         f4_title: "Brand Hub & Equipamentos",
         f4_desc: "Explore catálogos oficiais das principais marcas de raquetes, borrachas e mesas com contato direto.",
         partner_title: "Representa uma marca, clube ou federação?",
-        partner_desc: "Integre seu catálogo em nosso Brand Hub, atualize os dados oficiais do seu clube ou solicite nosso Media Kit.",
+        partner_desc: "Integre seu catálogo em nosso Brand Hub, atualize os dados oficiais do seu clube ou confira nosso Media Kit.",
         partner_cta: "Entrar em contato: info@ppctt.app",
+        partner_mediakit: "Ver Media Kit",
         f_home: "Início",
         f_privacy: "Política de Privacidade e Exclusão de Conta",
         f_terms: "Termos e Condições",
